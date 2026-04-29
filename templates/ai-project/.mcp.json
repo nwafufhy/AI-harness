@@ -1,0 +1,13 @@
+# See https://github.com/nwafufhy/claude-howto/tree/main/05-mcp for examples
+
+{
+  "mcpServers": {
+    // "github": {
+    //   "command": "npx",
+    //   "args": ["-y", "@anthropic-ai/mcp-server-github"],
+    //   "env": {
+    //     "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+    //   }
+    // }
+  }
+}
